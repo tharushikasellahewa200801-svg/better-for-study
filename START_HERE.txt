@@ -1,0 +1,19 @@
+ET STUDY SPACE v3 — START HERE
+
+1. Extract this ZIP into a new folder.
+2. Open the extracted folder in VS Code.
+3. Open Terminal > New Terminal.
+4. Run: node -v
+5. Run: npm.cmd -v
+6. Run: npm.cmd install
+7. Run: npm.cmd run dev
+8. Open: http://127.0.0.1:5173/
+
+Keep the terminal open while using the website.
+
+If PowerShell blocks npm scripts, use npm.cmd (not npm).
+
+The AI tutor is optional. It needs an OpenAI API key in a server-side .env file.
+Do not put the API key in any file inside src/ or share it in a screenshot.
+
+See README.md for full instructions and official NIE / Department of Examinations links.
