@@ -1,0 +1,946 @@
+{
+  "syllabus": [
+    {
+      "grade": "12",
+      "code": "01",
+      "title": "ඉංජිනේරු තාක්ෂණවේදයේ සංවර්ධනය",
+      "periods": 7,
+      "topics": [
+        "ඉංජිනේරු තාක්ෂණවේදය හැඳින්වීම",
+        "තාක්ෂණයේ සංවර්ධන අවධි",
+        "මානව හා පරිසරයට ඇති බලපෑම්",
+        "නවෝත්පාදන සහ නිෂ්පාදන කළමනාකරණය"
+      ]
+    },
+    {
+      "grade": "12",
+      "code": "02",
+      "title": "ඉංජිනේරුමය කාර්යයන් සඳහා සැලසුම් චිත්‍ර",
+      "periods": 40,
+      "topics": [
+        "සැලසුම් චිත්‍ර වර්ග හා සංකේත",
+        "ඇඳීමේ උපකරණ සහ සම්මත",
+        "ජ්‍යාමිතික නිර්මාණ",
+        "පරිමාණ සහ මාන යෙදීම",
+        "සෘජු ප්‍රක්ෂේපණ (Orthographic Projection)",
+        "සමමිතික ප්‍රක්ෂේපණ (Isometric Projection)"
+      ]
+    },
+    {
+      "grade": "12",
+      "code": "03",
+      "title": "වැඩ පරිසරයේ ආරක්ෂාව සහ සෞඛ්‍යය",
+      "periods": 10,
+      "topics": [
+        "වැඩපොළ ආරක්ෂාව",
+        "අනතුරු හඳුනාගැනීම සහ අවදානම් තක්සේරුව",
+        "පුද්ගලික ආරක්ෂක උපකරණ (PPE)",
+        "ගිනි ආරක්ෂාව සහ ප්‍රථමාධාර"
+      ]
+    },
+    {
+      "grade": "12",
+      "code": "04",
+      "title": "ගොඩනැගිලි ඉදිකිරීම් තාක්ෂණය",
+      "periods": 49,
+      "topics": [
+        "භූමිය සකස් කිරීම සහ අත්තිවාරම්",
+        "ගඩොල් හා බ්ලොක් බිත්ති",
+        "කොන්ක්‍රීට් සහ ශක්තිමත් කොන්ක්‍රීට්",
+        "දොර, ජනෙල් සහ වහල",
+        "ගොඩනැගිලි ද්‍රව්‍ය සහ පරීක්ෂණ"
+      ]
+    },
+    {
+      "grade": "12",
+      "code": "05",
+      "title": "යන්ත්‍ර ක්‍රියාකාරීත්වය සහ යාන්ත්‍රණ",
+      "periods": 36,
+      "topics": [
+        "සරල යන්ත්‍ර (Simple Machines)",
+        "බල සම්ප්‍රේෂණය (Power Transmission)",
+        "ගියර්, පටි සහ දාම ධාවක",
+        "බෙයාරිං සහ ලිහිසි කිරීම",
+        "යන්ත්‍ර නඩත්තුව"
+      ]
+    },
+    {
+      "grade": "12",
+      "code": "06",
+      "title": "මෝටර් රථ පද්ධති සහ නඩත්තුව",
+      "periods": 58,
+      "topics": [
+        "අභ්‍යන්තර දහන එන්ජිම (IC Engine)",
+        "සිසිලන සහ ලිහිසි පද්ධති",
+        "සම්ප්‍රේෂණ පද්ධතිය",
+        "තිරිංග සහ සුක්කානම් පද්ධති",
+        "වාහන නඩත්තුව සහ දෝෂ හඳුනාගැනීම"
+      ]
+    },
+    {
+      "grade": "12",
+      "code": "07",
+      "title": "විදුලි ශක්තියේ භාවිතය",
+      "periods": 46,
+      "topics": [
+        "විදුලි මූලික සංකල්ප",
+        "ඕම් නියමය (Ohm's Law)",
+        "ගෘහස්ථ විදුලි රැහැන් පද්ධතිය",
+        "ආරක්ෂක උපාංග සහ භූගත කිරීම",
+        "විදුලි බලය සහ ශක්ති පරිභෝජනය"
+      ]
+    },
+    {
+      "grade": "12",
+      "code": "08",
+      "title": "නිෂ්පාදන තාක්ෂණය සහ ද්‍රව්‍ය",
+      "periods": 36,
+      "topics": [
+        "ඉංජිනේරු ද්‍රව්‍ය වර්ග",
+        "ලෝහ සහ මිශ්‍ර ලෝහ",
+        "නිෂ්පාදන ක්‍රියාවලි",
+        "වෙල්ඩින්, කැපීම සහ හැඩගැස්වීම",
+        "තත්ත්ව පාලනය"
+      ]
+    },
+    {
+      "grade": "12",
+      "code": "09",
+      "title": "මිනුම් සහ මිනුම් උපකරණ",
+      "periods": 18,
+      "topics": [
+        "SI ඒකක සහ මිනුම්",
+        "වර්නියර් කැලිපරය (Vernier Caliper)",
+        "මයික්‍රොමීටරය (Micrometer)",
+        "මිනුම් දෝෂ සහ නිරවද්‍යතාව"
+      ]
+    },
+    {
+      "grade": "13",
+      "code": "01",
+      "title": "ඉංජිනේරු ප්‍රමිතීන් සහ පිරිවිතර",
+      "periods": 10,
+      "topics": [
+        "ඉංජිනේරු ප්‍රමිතීන් (Standards)",
+        "පිරිවිතර (Specifications)",
+        "තත්ත්ව සහතිකය (Quality Assurance)",
+        "ඉවසීම (Tolerance)"
+      ]
+    },
+    {
+      "grade": "13",
+      "code": "02",
+      "title": "විදුලි ජවය ජනනය, සම්ප්‍රේෂණය සහ බෙදාහැරීම",
+      "periods": 44,
+      "topics": [
+        "ශක්ති ප්‍රභව සහ විදුලි ජනනය",
+        "ජල විදුලි බලාගාර",
+        "විදුලි ජනක සහ ට්‍රාන්ස්ෆෝමර්",
+        "සම්ප්‍රේෂණ හා බෙදාහැරීම",
+        "ජාතික විදුලිබල පද්ධතිය"
+      ]
+    },
+    {
+      "grade": "13",
+      "code": "03",
+      "title": "ඉලෙක්ට්‍රොනික තාක්ෂණය සහ භාවිත",
+      "periods": 74,
+      "topics": [
+        "අර්ධ සන්නායක (Semiconductors)",
+        "ඩයෝඩ සහ ට්‍රාන්සිස්ටර",
+        "රෙක්ටිෆයර් සහ බල සැපයුම්",
+        "ඩිජිටල් ඉලෙක්ට්‍රොනික පරිපථ",
+        "සන්නිවේදන පද්ධති"
+      ]
+    },
+    {
+      "grade": "13",
+      "code": "04",
+      "title": "තරල යන්ත්‍ර (Fluid Machines)",
+      "periods": 39,
+      "topics": [
+        "තරලවල ගුණ",
+        "පොම්ප (Pumps)",
+        "සම්පීඩක (Compressors)",
+        "ටර්බයින (Turbines)",
+        "හයිඩ්‍රොලික් සහ නියුමැටික් පද්ධති"
+      ]
+    },
+    {
+      "grade": "13",
+      "code": "05",
+      "title": "බිම් මැනීම සහ මට්ටම් ගැනීම",
+      "periods": 52,
+      "topics": [
+        "මිනින්දෝරු මූලධර්ම",
+        "දුර සහ කෝණ මැනීම",
+        "මට්ටම් ගැනීම (Levelling)",
+        "මට්ටම් පොත සහ උස වෙනස",
+        "ක්ෂේත්‍ර මිනුම් දෝෂ"
+      ]
+    },
+    {
+      "grade": "13",
+      "code": "06",
+      "title": "ගෘහස්ථ ජල සම්පාදනය සහ අපද්‍රව්‍ය කළමනාකරණය",
+      "periods": 37,
+      "topics": [
+        "ජල සැපයුම් පද්ධතිය",
+        "පොම්ප සහ ගබඩා ටැංකි",
+        "ජලාපවහන පද්ධතිය",
+        "අපද්‍රව්‍ය බැහැර කිරීම සහ පිරිපහදු කිරීම",
+        "සනීපාරක්ෂාව සහ නඩත්තුව"
+      ]
+    },
+    {
+      "grade": "13",
+      "code": "07",
+      "title": "ගොඩනැගිලි ප්‍රමාණ සහ පිරිවැය ඇස්තමේන්තු",
+      "periods": 26,
+      "topics": [
+        "ගොඩනැගිලි සැලසුම් කියවීම",
+        "ප්‍රමාණ මැනීම",
+        "ප්‍රමාණ බිල්පත (BOQ)",
+        "ද්‍රව්‍ය සහ ශ්‍රම පිරිවැය",
+        "පිරිවැය ඇස්තමේන්තු"
+      ]
+    },
+    {
+      "grade": "13",
+      "code": "08",
+      "title": "නිෂ්පාදන සහ ව්‍යාපාර සංවර්ධනය",
+      "periods": 18,
+      "topics": [
+        "ව්‍යවසායකත්වය (Entrepreneurship)",
+        "ව්‍යාපාර අදහස් සහ අවස්ථා",
+        "නිෂ්පාදන සැලසුම්කරණය",
+        "පිරිවැය, මිලකරණය සහ අලෙවිකරණය",
+        "ව්‍යාපාර කළමනාකරණය"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "12-01-01",
+      "grade": "12",
+      "unit": "01",
+      "title": "ඉංජිනේරු තාක්ෂණවේදය යනු කුමක්ද?",
+      "topic": "හැඳින්වීම",
+      "level": "මූලික",
+      "minutes": 20,
+      "body": "ඉංජිනේරු තාක්ෂණවේදය (Engineering Technology) යනු විද්‍යාත්මක දැනුම, ගණිතමය ක්‍රම සහ ප්‍රායෝගික කුසලතා යොදාගෙන මිනිස් අවශ්‍යතා සඳහා විසඳුම් සැලසුම් කිරීම, නිෂ්පාදනය කිරීම, පරීක්ෂා කිරීම සහ නඩත්තු කිරීමයි. උදාහරණයක් ලෙස පාලමක් සැලසුම් කිරීමේදී බල (Forces), ද්‍රව්‍ය (Materials), පිරිවැය (Cost) සහ ආරක්ෂාව (Safety) එකට සලකා බලයි.",
+      "key": [
+        "ගැටලුව හඳුනාගැනීම (Problem Identification)",
+        "සැලසුම් කිරීම (Design)",
+        "නිෂ්පාදනය/ඉදිකිරීම (Manufacturing/Construction)",
+        "පරීක්ෂා කිරීම සහ නඩත්තුව (Testing & Maintenance)"
+      ],
+      "example": "ගංවතුරට ඔරොත්තු දෙන පාලමක් සැලසුම් කිරීමේදී ජල ප්‍රවාහය, පාලමේ බර දරාගැනීමේ හැකියාව සහ ද්‍රව්‍ය තෝරාගැනීම සලකා බලයි.",
+      "formula": ""
+    },
+    {
+      "id": "12-02-01",
+      "grade": "12",
+      "unit": "02",
+      "title": "සැලසුම් චිත්‍ර කියවීම",
+      "topic": "සැලසුම් චිත්‍ර වර්ග හා සංකේත",
+      "level": "මූලික",
+      "minutes": 25,
+      "body": "සැලසුම් චිත්‍රයක් (Engineering Drawing) යනු වස්තුවක හැඩය, ප්‍රමාණය, පිහිටීම සහ නිර්මාණ විස්තර සම්මත සංකේත හා රේඛා මගින් පෙන්වන තාක්ෂණික භාෂාවකි. සිවිල් (Civil), යාන්ත්‍රික (Mechanical) සහ විදුලි (Electrical) සැලසුම් චිත්‍ර ප්‍රධාන වශයෙන් හමුවේ. චිත්‍රයක් කියවීමේදී මාතෘකා කොටුව, පරිමාණය (Scale), මාන (Dimensions) සහ රේඛා වර්ග පරීක්ෂා කරන්න.",
+      "key": [
+        "දෘශ්‍ය රේඛාව (Visible line)",
+        "සැඟවුණු රේඛාව (Hidden line)",
+        "මධ්‍ය රේඛාව (Centre line)",
+        "මාන රේඛාව (Dimension line)"
+      ],
+      "example": "ඝන වස්තුවක ඉදිරිපස, ඉහළ සහ පැති දර්ශන එකට බැලීමෙන් එහි සම්පූර්ණ හැඩය තේරුම් ගත හැක.",
+      "formula": ""
+    },
+    {
+      "id": "12-02-02",
+      "grade": "12",
+      "unit": "02",
+      "title": "සෘජු ප්‍රක්ෂේපණය (Orthographic Projection)",
+      "topic": "ප්‍රක්ෂේපණ ක්‍රම",
+      "level": "මධ්‍යම",
+      "minutes": 30,
+      "body": "සෘජු ප්‍රක්ෂේපණය (Orthographic Projection) යනු වස්තුවක එකිනෙකට ලම්බක තල මත ලැබෙන දර්ශන භාවිතයෙන් එහි හැඩය නිරූපණය කරන ක්‍රමයකි. සාමාන්‍යයෙන් ඉදිරි දර්ශනය (Front View), ඉහළ දර්ශනය (Top View) සහ පැති දර්ශනය (Side View) යොදා ගනී. පළමු කෝණ ක්‍රමය (First-angle projection) සහ තෙවන කෝණ ක්‍රමය (Third-angle projection) අතර දර්ශන පිහිටීම වෙනස් වේ.",
+      "key": [
+        "දර්ශන එකිනෙකට සම්බන්ධව නිවැරදිව පෙළගස්වන්න.",
+        "සැඟවුණු දාර සඳහා සම්මත බිඳුණු රේඛා යොදන්න.",
+        "පරිමාණය සහ මාන නිවැරදිව දක්වන්න."
+      ],
+      "example": "පෙට්ටියක ඉදිරි, ඉහළ සහ දකුණු පැති දර්ශන ඇඳීමෙන් එහි දිග, පළල සහ උස පැහැදිලි වේ.",
+      "formula": ""
+    },
+    {
+      "id": "12-03-01",
+      "grade": "12",
+      "unit": "03",
+      "title": "වැඩපොළේ අවදානම් හඳුනාගැනීම",
+      "topic": "ආරක්ෂාව",
+      "level": "මූලික",
+      "minutes": 20,
+      "body": "අවදානම (Hazard) යනු තුවාලයක් හෝ හානියක් ඇති කළ හැකි මූලාශ්‍රයකි. අවදානම් තක්සේරුව (Risk Assessment) මගින් සිදුවිය හැකි අනතුරේ සම්භාවිතාව සහ එහි බරපතළකම සලකා පාලන ක්‍රියාමාර්ග තීරණය කරයි. යන්ත්‍ර භාවිතයේදී ආරක්ෂක ආවරණ ඉවත් නොකළ යුතු අතර සුදුසු පුද්ගලික ආරක්ෂක උපකරණ (PPE) පැළඳිය යුතුය.",
+      "key": [
+        "ආරක්ෂිත ඇස් කණ්ණාඩි (Safety goggles)",
+        "අත් ආවරණ (Gloves) — යන්ත්‍රයේ ස්වභාවයට ගැළපෙන විට පමණි",
+        "කන් ආරක්ෂක (Ear protection)",
+        "හදිසි නැවතුම් ස්විචය (Emergency stop)"
+      ],
+      "example": "විදුම් යන්ත්‍රයක් ක්‍රියාත්මක කිරීමට පෙර වැඩ කොටස තදින් සවි කර, ලිහිල් ඇඳුම් හා ආභරණ ඉවත් කරන්න.",
+      "formula": ""
+    },
+    {
+      "id": "12-04-01",
+      "grade": "12",
+      "unit": "04",
+      "title": "අත්තිවාරම්වල කාර්යය",
+      "topic": "ගොඩනැගිලි ඉදිකිරීම්",
+      "level": "මූලික",
+      "minutes": 25,
+      "body": "අත්තිවාරම (Foundation) යනු ගොඩනැගිල්ලේ බර ආරක්ෂිතව භූමියට පවරන පහළම ව්‍යුහාත්මක කොටසයි. එය බර (Load) බෙදාහැරීම, අධික අවපාතය (Settlement) අඩු කිරීම සහ ව්‍යුහයේ ස්ථාවරතාව පවත්වා ගැනීම සඳහා උපකාරී වේ. අත්තිවාරම් වර්ගය තීරණය කිරීමේදී පසෙහි දරාගැනීමේ ධාරිතාව (Bearing Capacity), ගොඩනැගිල්ලේ බර සහ භූගත ජල මට්ටම සලකා බලයි.",
+      "key": [
+        "පස පරීක්ෂා කිරීම වැදගත්ය.",
+        "තීරු අත්තිවාරම (Strip footing) බිත්ති යට යොදාගත හැක.",
+        "තනි පදනම් අත්තිවාරම (Pad footing) තීරු යට යොදාගත හැක."
+      ],
+      "example": "දරාගැනීමේ හැකියාව අඩු පසකදී පදනමේ ප්‍රමාණය සහ වර්ගය ඉංජිනේරු සැලසුම අනුව තීරණය කළ යුතුය.",
+      "formula": ""
+    },
+    {
+      "id": "12-05-01",
+      "grade": "12",
+      "unit": "05",
+      "title": "බල සම්ප්‍රේෂණයේ මූලධර්ම",
+      "topic": "යාන්ත්‍රණ",
+      "level": "මධ්‍යම",
+      "minutes": 25,
+      "body": "බල සම්ප්‍රේෂණය (Power Transmission) යනු මෝටරයක හෝ එන්ජිමකින් නිපදවන යාන්ත්‍රික බලය අවශ්‍ය කොටසකට ගෙනයාමයි. පටි ධාවක (Belt Drive), දාම ධාවක (Chain Drive) සහ ගියර් ධාවක (Gear Drive) පොදු ක්‍රම වේ. තෝරාගැනීමේදී මධ්‍ය දුර, වේග අනුපාතය, බර, ශබ්දය සහ නඩත්තුව සලකා බලයි.",
+      "key": [
+        "පටි ධාවකය සරල හා සාපේක්ෂව නිහඬය.",
+        "දාම ධාවකයේ ලිස්සා යාම අඩුය.",
+        "ගියර් මගින් නිශ්චිත වේග අනුපාතයක් ලබාගත හැක."
+      ],
+      "example": "බයිසිකලයක පැඩලයේ සිට පසුපස රෝදයට බලය දාමය හරහා සම්ප්‍රේෂණය වේ.",
+      "formula": "Ideal belt speed ratio: N₁D₁ = N₂D₂ (no slip assumption)."
+    },
+    {
+      "id": "12-06-01",
+      "grade": "12",
+      "unit": "06",
+      "title": "සිව් පහර එන්ජිමේ ක්‍රියාකාරිත්වය",
+      "topic": "මෝටර් රථ පද්ධති",
+      "level": "මධ්‍යම",
+      "minutes": 30,
+      "body": "සිව් පහර අභ්‍යන්තර දහන එන්ජිමක (Four-stroke IC Engine) චක්‍රය ඉන්ධන-වායු මිශ්‍රණය හෝ වාතය සිලින්ඩරයට ඇතුළු කිරීම, සම්පීඩනය, දහනයෙන් බලය ලබාගැනීම සහ දහන වායු පිට කිරීම යන පහර හතරකින් සමන්විත වේ. ඒවා ඇතුළු කිරීම (Intake), සම්පීඩනය (Compression), බල පහර (Power) සහ පිටකිරීම (Exhaust) වේ.",
+      "key": [
+        "චක්‍රයක් සම්පූර්ණ වීමට ක්‍රෑන්ක් ෂාෆ්ට් (Crankshaft) වට දෙකක් අවශ්‍ය වේ.",
+        "කැම් ෂාෆ්ට් (Camshaft) කපාට විවෘත/වසා දමයි.",
+        "දහනයෙන් ලැබෙන ශක්තිය යාන්ත්‍රික කාර්යයක් බවට පත්වේ."
+      ],
+      "example": "මෝටර් රථයක පෙට්‍රල් එන්ජිමක Spark plug මගින් මිශ්‍රණය දල්වයි.",
+      "formula": ""
+    },
+    {
+      "id": "12-07-01",
+      "grade": "12",
+      "unit": "07",
+      "title": "ඕම් නියමය (Ohm's Law)",
+      "topic": "විදුලි ශක්තිය",
+      "level": "මූලික",
+      "minutes": 25,
+      "body": "නියත භෞතික තත්ත්වයන් යටතේ සන්නායකයක අග්‍ර දෙක අතර විභව අන්තරය (Potential Difference) එය හරහා ගලායන ධාරාවට (Current) සමානුපාතික වේ. එය V = IR ලෙස ලියයි. මෙහි V වෝල්ට් (V), I ඇම්පියර් (A), R ඕම් (Ω) වලින් මනිනු ලැබේ. මෙම සම්බන්ධතාවය Ohmic conductor සඳහා අදාළ වේ.",
+      "key": [
+        "V = I × R",
+        "I = V / R",
+        "R = V / I",
+        "ශ්‍රේණිගත පරිපථයක මුළු ප්‍රතිරෝධය Rₜ = R₁ + R₂ + ..."
+      ],
+      "example": "R = 6 Ω සහ I = 2 A නම් V = 2 × 6 = 12 V වේ.",
+      "formula": "V = IR"
+    },
+    {
+      "id": "12-08-01",
+      "grade": "12",
+      "unit": "08",
+      "title": "ඉංජිනේරු ද්‍රව්‍ය වර්ග",
+      "topic": "නිෂ්පාදන තාක්ෂණය",
+      "level": "මූලික",
+      "minutes": 20,
+      "body": "ඉංජිනේරු ද්‍රව්‍ය (Engineering Materials) තෝරාගැනීමේදී ශක්තිය (Strength), තදබව (Hardness), ආතන්‍යතාව (Ductility), භංගුරතාව (Brittleness), විඛාදන ප්‍රතිරෝධය (Corrosion Resistance) සහ පිරිවැය සලකා බලයි. ලෝහ, බහුඅවයවික, සෙරමික් සහ සංයුක්ත ද්‍රව්‍ය ප්‍රධාන කාණ්ඩ වේ.",
+      "key": [
+        "වානේ (Steel) ශක්තිමත් ව්‍යුහ සඳහා බහුලව යොදාගනී.",
+        "ඇලුමිනියම් (Aluminium) සැහැල්ලු හා විඛාදන ප්‍රතිරෝධී වේ.",
+        "සෙරමික් (Ceramic) සාමාන්‍යයෙන් තද නමුත් භංගුර විය හැක."
+      ],
+      "example": "ගොඩනැගිලි කොන්ක්‍රීට් තුළ වානේ reinforcement යෙදීමෙන් ආතන්‍ය බර දරාගැනීම වැඩි කරයි.",
+      "formula": ""
+    },
+    {
+      "id": "12-09-01",
+      "grade": "12",
+      "unit": "09",
+      "title": "වර්නියර් කැලිපරය භාවිතය",
+      "topic": "මිනුම්",
+      "level": "මධ්‍යම",
+      "minutes": 25,
+      "body": "වර්නියර් කැලිපරය (Vernier Caliper) මගින් බාහිර විෂ්කම්භය, අභ්‍යන්තර විෂ්කම්භය සහ ගැඹුර මැනිය හැක. අවම මිනුම (Least Count) ප්‍රධාන පරිමාණ කොටසක අගය හා වර්නියර් පරිමාණයේ කොටස් සැකැස්ම මත තීරණය වේ. කියවීමේදී Zero Error පරීක්ෂා කර ඇස් මට්ටමින් පරිමාණය බලන්න.",
+      "key": [
+        "ප්‍රධාන පරිමාණ කියවීම (Main Scale Reading)",
+        "වර්නියර් කියවීම (Vernier Reading)",
+        "සම්පූර්ණ කියවීම = MSR + (VSR × LC)",
+        "Zero correction යෙදීම අවශ්‍ය විය හැක."
+      ],
+      "example": "MSR = 12 mm, VSR = 4, LC = 0.1 mm නම් කියවීම 12.4 mm වේ.",
+      "formula": "Reading = MSR + (VSR × Least Count)"
+    },
+    {
+      "id": "13-01-01",
+      "grade": "13",
+      "unit": "01",
+      "title": "ප්‍රමිතීන් සහ පිරිවිතර",
+      "topic": "ඉංජිනේරු ප්‍රමිතීන්",
+      "level": "මූලික",
+      "minutes": 20,
+      "body": "ඉංජිනේරු ප්‍රමිතියක් (Engineering Standard) යනු නිෂ්පාදන, ක්‍රියාවලි හෝ සේවා සඳහා එකඟ වූ තාක්ෂණික අවශ්‍යතා හා ක්‍රමවේද වේ. පිරිවිතර (Specification) මගින් නිශ්චිත ව්‍යාපෘතියක අවශ්‍ය ද්‍රව්‍ය, මාන, ගුණාංග සහ කාර්ය සාධන සීමා දක්වයි. තත්ත්ව සහතිකය (Quality Assurance) ක්‍රියාවලිය පුරා ගුණාත්මකභාවය පවත්වා ගැනීමට යොදාගනී.",
+      "key": [
+        "ප්‍රමිතීන් එකම ගුණාත්මක මට්ටමක් පවත්වා ගැනීමට උපකාරී වේ.",
+        "Tolerance යනු අවසර ලත් මාන වෙනස්වීමයි.",
+        "පරීක්ෂණ ප්‍රතිඵල ලේඛනගත කළ යුතුය."
+      ],
+      "example": "බෝල්ට් එකක නාමික විෂ්කම්භය සහ අවසර ලත් වෙනස්වීම පිරිවිතරයක දැක්විය හැක.",
+      "formula": ""
+    },
+    {
+      "id": "13-02-01",
+      "grade": "13",
+      "unit": "02",
+      "title": "විදුලි ජනනය සහ ශක්ති ප්‍රභව",
+      "topic": "විදුලි බල පද්ධති",
+      "level": "මධ්‍යම",
+      "minutes": 30,
+      "body": "විදුලි ජනනය (Electricity Generation) යනු වෙනත් ශක්ති ආකාරයක් විදුලි ශක්තිය බවට පරිවර්තනය කිරීමයි. ජල විදුලි බලාගාරයක ජලයේ විභව ශක්තිය ටර්බයිනයක් හරහා යාන්ත්‍රික ශක්තියටත්, ජනකය (Generator) හරහා විදුලි ශක්තියටත් පරිවර්තනය වේ. සූර්ය කෝෂ (Solar Cells) ආලෝක ශක්තිය සෘජුව විදුලිය බවට පරිවර්තනය කරයි.",
+      "key": [
+        "පුනර්ජනනීය ශක්ති ප්‍රභව: සූර්ය, සුළං, ජල.",
+        "ජනකය විද්‍යුත් චුම්බක ප්‍රේරණය (Electromagnetic Induction) භාවිත කරයි.",
+        "විදුලි ජාලයේ සම්ප්‍රේෂණය හා බෙදාහැරීම වෙනස් අදියර වේ."
+      ],
+      "example": "ජල විදුලි බලාගාරයක ජලය ටර්බයිනය කරකවා ජනකය ධාවනය කරයි.",
+      "formula": ""
+    },
+    {
+      "id": "13-03-01",
+      "grade": "13",
+      "unit": "03",
+      "title": "අර්ධ සන්නායක සහ ඩයෝඩ",
+      "topic": "ඉලෙක්ට්‍රොනික තාක්ෂණය",
+      "level": "මධ්‍යම",
+      "minutes": 30,
+      "body": "අර්ධ සන්නායක (Semiconductor) ද්‍රව්‍යවල විද්‍යුත් සන්නායකතාව සන්නායක හා පරිවාරක අතර පවතී. සිලිකන් (Silicon) බහුලව භාවිත වේ. P-type සහ N-type ද්‍රව්‍ය එක් කළ විට PN junction එකක් ලැබේ. ඩයෝඩය (Diode) සාමාන්‍යයෙන් එක් දිශාවකට ධාරාව ගලා යාමට ඉඩ දෙයි; එබැවින් Rectifier පරිපථවල භාවිත වේ.",
+      "key": [
+        "Forward bias තත්ත්වයේදී ධාරාව ගලා යාම පහසු වේ.",
+        "Reverse bias තත්ත්වයේදී සාමාන්‍යයෙන් ධාරාව ඉතා අඩුය.",
+        "ඩයෝඩයේ ධ්‍රැවීයතාව නිවැරදිව හඳුනාගන්න."
+      ],
+      "example": "Bridge rectifier එකක් AC ආදානයක් pulsating DC බවට පරිවර්තනය කරයි.",
+      "formula": ""
+    },
+    {
+      "id": "13-04-01",
+      "grade": "13",
+      "unit": "04",
+      "title": "පොම්පයක ක්‍රියාකාරිත්වය",
+      "topic": "තරල යන්ත්‍ර",
+      "level": "මධ්‍යම",
+      "minutes": 25,
+      "body": "පොම්පයක් (Pump) යනු යාන්ත්‍රික ශක්තිය තරලයට ලබාදී එහි පීඩනය හෝ ගලායාම වැඩි කරන යන්ත්‍රයකි. කේන්ද්‍රාපසාරී පොම්පය (Centrifugal Pump) තුළ Impeller එක භ්‍රමණය වීමෙන් තරලයට වේගය ලබාදෙන අතර casing එක තුළ එම වේග ශක්තියෙන් කොටසක් පීඩන ශක්තියට පරිවර්තනය වේ. පොම්පයක් තෝරාගැනීමේදී flow rate, head සහ efficiency සලකා බලයි.",
+      "key": [
+        "Suction line මගින් තරලය ඇතුළු වේ.",
+        "Delivery line මගින් තරලය පිටතට යවයි.",
+        "Priming අවශ්‍යතාව පොම්ප වර්ගය අනුව වෙනස් වේ."
+      ],
+      "example": "ගබඩා ටැංකියකට ළිඳකින් ජලය ගෙනයාම සඳහා පොම්පයක් යොදාගත හැක.",
+      "formula": "Hydraulic power = ρgQH (ideal fluid power)"
+    },
+    {
+      "id": "13-05-01",
+      "grade": "13",
+      "unit": "05",
+      "title": "මට්ටම් ගැනීමේ මූලධර්ම",
+      "topic": "බිම් මැනීම",
+      "level": "මධ්‍යම",
+      "minutes": 25,
+      "body": "මට්ටම් ගැනීම (Levelling) යනු භූමියේ ස්ථාන අතර උස වෙනස තීරණය කිරීමේ මිනින්දෝරු ක්‍රමයකි. Level instrument එකක් සහ staff එකක් භාවිත කර කියවීම් ලබාගනී. Height of Instrument (HI) ක්‍රමයේදී HI = RL + BS වන අතර නව ස්ථානයක RL = HI − FS වේ. BS යනු Back Sight, FS යනු Fore Sight සහ RL යනු Reduced Level වේ.",
+      "key": [
+        "Instrument එක ස්ථාවරව සකස් කරන්න.",
+        "Staff එක සිරස්ව තබන්න.",
+        "අවසානයේ arithmetic check එක කරන්න."
+      ],
+      "example": "RL = 100.000 m සහ BS = 1.250 m නම් HI = 101.250 m වේ. FS = 2.000 m නම් ඊළඟ RL = 99.250 m වේ.",
+      "formula": "HI = RL + BS; RL = HI − FS"
+    },
+    {
+      "id": "13-06-01",
+      "grade": "13",
+      "unit": "06",
+      "title": "ගෘහස්ථ ජල සැපයුම් පද්ධතිය",
+      "topic": "ජල සම්පාදනය",
+      "level": "මූලික",
+      "minutes": 25,
+      "body": "ගෘහස්ථ ජල සැපයුම් පද්ධතියක (Domestic Water Supply System) ප්‍රධාන අංග ලෙස ප්‍රධාන සැපයුම, මීටරය, පාලන කපාට, ගබඩා ටැංකිය, පොම්ප සහ බෙදාහැරීමේ නළ පද්ධතිය හඳුනාගත හැක. සැලසුමේදී අවශ්‍ය ප්‍රවාහ අනුපාතය, පීඩනය, ජල ගුණාත්මකභාවය, කාන්දුවීම් සහ නඩත්තුව සලකා බලයි.",
+      "key": [
+        "Backflow වැළැක්වීම වැදගත්ය.",
+        "නළවල ප්‍රමාණය අවශ්‍ය ප්‍රවාහයට ගැළපිය යුතුය.",
+        "පානීය ජලය අපද්‍රව්‍ය නළවලින් වෙන්ව තබන්න."
+      ],
+      "example": "උඩු මහලේ ටැංකියක් gravity head මගින් පහළ නළවලට ජල පීඩනය ලබාදෙයි.",
+      "formula": ""
+    },
+    {
+      "id": "13-07-01",
+      "grade": "13",
+      "unit": "07",
+      "title": "ප්‍රමාණ බිල්පත (BOQ) හැඳින්වීම",
+      "topic": "ඇස්තමේන්තුකරණය",
+      "level": "මධ්‍යම",
+      "minutes": 25,
+      "body": "ප්‍රමාණ බිල්පත (Bill of Quantities – BOQ) යනු ඉදිකිරීම් කාර්යයකට අවශ්‍ය වැඩ අයිතම, ඒකක, ප්‍රමාණ සහ මිල ගණන් ක්‍රමානුකූලව දක්වන ලේඛනයකි. එය මිල ගණන් ලබාගැනීම, පිරිවැය ඇස්තමේන්තු කිරීම සහ ව්‍යාපෘති පාලනය සඳහා උපකාරී වේ. මිනුම් නීති සහ ව්‍යාපෘති පිරිවිතර අනුව ප්‍රමාණ ගණනය කළ යුතුය.",
+      "key": [
+        "අයිතම විස්තරය (Description)",
+        "ඒකකය (Unit)",
+        "ප්‍රමාණය (Quantity)",
+        "ඒකක මිල (Rate)",
+        "මුළු මුදල = Quantity × Rate"
+      ],
+      "example": "ප්‍රමාණය 12 m² සහ ඒකක මිල රු. 2,500 නම් මුළු මුදල රු. 30,000 වේ.",
+      "formula": "Amount = Quantity × Rate"
+    },
+    {
+      "id": "13-08-01",
+      "grade": "13",
+      "unit": "08",
+      "title": "ව්‍යවසායකත්වය සහ ව්‍යාපාර අදහස්",
+      "topic": "ව්‍යාපාර සංවර්ධනය",
+      "level": "මූලික",
+      "minutes": 20,
+      "body": "ව්‍යවසායකත්වය (Entrepreneurship) යනු අවස්ථාවක් හඳුනාගෙන අවදානම කළමනාකරණය කරමින් භාණ්ඩයක් හෝ සේවාවක් නිර්මාණය කර වටිනාකමක් ඇති කිරීමේ ක්‍රියාවලියයි. ව්‍යාපාර අදහසක් තක්සේරු කිරීමේදී පාරිභෝගික අවශ්‍යතා, වෙළඳපොළ, සම්පත්, තරඟය, පිරිවැය සහ ආදායම් මාර්ග සලකා බලයි.",
+      "key": [
+        "වෙළඳපොළ පර්යේෂණ (Market Research)",
+        "ව්‍යාපාර සැලැස්ම (Business Plan)",
+        "ස්ථාවර පිරිවැය (Fixed Cost) සහ විචල්‍ය පිරිවැය (Variable Cost)",
+        "ලාභය = ආදායම − මුළු පිරිවැය"
+      ],
+      "example": "දේශීය කෘෂි නිෂ්පාදන සඳහා ඇසුරුම් සේවාවක් ආරම්භ කිරීමට පෙර ඉල්ලුම සහ පිරිවැය විශ්ලේෂණය කරන්න.",
+      "formula": "Profit = Revenue − Total Cost"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "grade": "12",
+      "unit": "01",
+      "question": "තාක්ෂණික ගැටලුවකට විසඳුමක් සැලසුම් කිරීමේදී මුලින්ම කළ යුත්තේ කුමක්ද?",
+      "options": [
+        "ගැටලුව සහ අවශ්‍යතාව හඳුනාගැනීම",
+        "අවසාන නිෂ්පාදනය විකිණීම",
+        "යන්ත්‍ර මිලදී ගැනීම",
+        "වර්ණ තෝරාගැනීම"
+      ],
+      "answer": 0,
+      "explanation": "සැලසුම් ක්‍රියාවලියේ පළමු පියවර ගැටලුව සහ පරිශීලක අවශ්‍යතාව නිවැරදිව හඳුනාගැනීමයි.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 2,
+      "grade": "12",
+      "unit": "02",
+      "question": "සෘජු ප්‍රක්ෂේපණයක (Orthographic Projection) ප්‍රධාන අරමුණ කුමක්ද?",
+      "options": [
+        "වස්තුවේ ඡායාරූපයක් ලබාගැනීම",
+        "වස්තුවේ නිවැරදි දර්ශන කිහිපයක් නිරූපණය කිරීම",
+        "වර්ණ පෙන්වීම",
+        "ද්‍රව්‍යයේ බර මැනීම"
+      ],
+      "answer": 1,
+      "explanation": "සෘජු ප්‍රක්ෂේපණය ඉදිරි, ඉහළ සහ පැති වැනි සම්මත දර්ශන මගින් වස්තුවේ හැඩය හා මාන පෙන්වයි.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 3,
+      "grade": "12",
+      "unit": "03",
+      "question": "යන්ත්‍රයක භ්‍රමණය වන කොටසක් ආවරණය කිරීමේ ප්‍රධාන හේතුව කුමක්ද?",
+      "options": [
+        "ශබ්දය වැඩි කිරීමට",
+        "අනතුරු අවදානම අඩු කිරීමට",
+        "වේගය අනිවාර්යයෙන් වැඩි කිරීමට",
+        "විදුලිය ඉතිරි කිරීමට"
+      ],
+      "answer": 1,
+      "explanation": "ආරක්ෂක ආවරණ (Guard) මගින් චලනය වන කොටස් සමඟ සෘජු සම්බන්ධ වීම වැළැක්වේ.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 4,
+      "grade": "12",
+      "unit": "04",
+      "question": "ගොඩනැගිල්ලක අත්තිවාරමේ ප්‍රධාන කාර්යය කුමක්ද?",
+      "options": [
+        "වහලය අලංකාර කිරීම",
+        "බර භූමියට ආරක්ෂිතව පවරා දීම",
+        "ජනෙල් සවි කිරීම",
+        "විදුලි රැහැන් සැඟවීම"
+      ],
+      "answer": 1,
+      "explanation": "අත්තිවාරම ව්‍යුහයේ බර පසට බෙදා පවරා ස්ථාවරතාව ලබා දෙයි.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 5,
+      "grade": "12",
+      "unit": "05",
+      "question": "බයිසිකලයක පැඩලයේ සිට පසුපස රෝදයට බලය සම්ප්‍රේෂණය කරන්නේ කුමක් මගින්ද?",
+      "options": [
+        "දාමය (Chain)",
+        "ට්‍රාන්ස්ෆෝමරය",
+        "ඩයෝඩය",
+        "පොම්පය"
+      ],
+      "answer": 0,
+      "explanation": "දාමය ඉදිරි sprocket එකේ භ්‍රමණය පසුපස sprocket එකට සම්ප්‍රේෂණය කරයි.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 6,
+      "grade": "12",
+      "unit": "06",
+      "question": "සිව් පහර එන්ජිමක බල පහරේදී සිදුවන්නේ කුමක්ද?",
+      "options": [
+        "පිස්ටනය ඉහළට ගොස් වාතය ඇතුළු කිරීම",
+        "දහනයෙන් ඇති පීඩනය පිස්ටනය පහළට තල්ලු කිරීම",
+        "පිටාර කපාටය පමණක් විවෘත වීම",
+        "ඉන්ධන ටැංකිය පිරවීම"
+      ],
+      "answer": 1,
+      "explanation": "බල පහරේදී දහන වායු ප්‍රසාරණය වී පිස්ටනය පහළට තල්ලු කරයි.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 7,
+      "grade": "12",
+      "unit": "07",
+      "question": "12 V සැපයුමකට 4 Ω ප්‍රතිරෝධයක් සම්බන්ධ කළ විට ධාරාව කීයද?",
+      "options": [
+        "2 A",
+        "3 A",
+        "4 A",
+        "48 A"
+      ],
+      "answer": 1,
+      "explanation": "Ohm's Law අනුව I = V/R = 12/4 = 3 A.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 8,
+      "grade": "12",
+      "unit": "07",
+      "question": "විදුලි පරිපථයක Fuse එකක ප්‍රධාන කාර්යය කුමක්ද?",
+      "options": [
+        "වෝල්ටීයතාව වැඩි කිරීම",
+        "අධි ධාරාවකදී පරිපථය විසන්ධි කිරීම",
+        "ධාරාව ගබඩා කිරීම",
+        "ප්‍රතිරෝධය ශූන්‍ය කිරීම"
+      ],
+      "answer": 1,
+      "explanation": "Fuse wire එකේ නියමිත ධාරා සීමාව ඉක්මවූ විට දියවී පරිපථය විවෘත කරයි.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 9,
+      "grade": "12",
+      "unit": "08",
+      "question": "වානේ (Steel) යනු කුමන ද්‍රව්‍ය කාණ්ඩයට අයත්ද?",
+      "options": [
+        "පොලිමර්",
+        "ලෝහ මිශ්‍ර ලෝහ",
+        "සෙරමික්",
+        "ස්වභාවික රබර්"
+      ],
+      "answer": 1,
+      "explanation": "වානේ යනු ප්‍රධාන වශයෙන් යකඩ සහ කාබන් අඩංගු මිශ්‍ර ලෝහයකි.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 10,
+      "grade": "12",
+      "unit": "09",
+      "question": "වර්නියර් කියවීමේදී Parallax Error අඩු කරන්නේ කෙසේද?",
+      "options": [
+        "පරිමාණය ඇස් මට්ටමින් කියවීම",
+        "උපකරණය වේගයෙන් චලනය කිරීම",
+        "ආලෝකය නිවා දැමීම",
+        "කියවීම අනුමාන කිරීම"
+      ],
+      "answer": 0,
+      "explanation": "ඇස දර්ශකයට ලම්බව තබා කියවීමෙන් parallax error අඩු කළ හැක.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 11,
+      "grade": "12",
+      "unit": "09",
+      "question": "ප්‍රධාන පරිමාණ කොටස 1 mm වන අතර වර්නියර් කොටස් 10ක් 9 mm ට සමාන නම් Least Count කීයද?",
+      "options": [
+        "1 mm",
+        "0.9 mm",
+        "0.1 mm",
+        "0.01 mm"
+      ],
+      "answer": 2,
+      "explanation": "LC = 1 MSD − 1 VSD = 1 − 0.9 = 0.1 mm.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 12,
+      "grade": "12",
+      "unit": "03",
+      "question": "PPE යන්නෙන් අදහස් කරන්නේ කුමක්ද?",
+      "options": [
+        "Personal Protective Equipment",
+        "Power Processing Engine",
+        "Primary Pressure Element",
+        "Personal Production Estimate"
+      ],
+      "answer": 0,
+      "explanation": "PPE යනු සේවකයාගේ සෞඛ්‍යය හා ආරක්ෂාව සඳහා පළඳින උපකරණ වේ.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 13,
+      "grade": "13",
+      "unit": "01",
+      "question": "ඉංජිනේරු ප්‍රමිතීන් භාවිතයේ ප්‍රධාන වාසිය කුමක්ද?",
+      "options": [
+        "සියලු නිෂ්පාදන එකම වර්ණයෙන් කිරීම",
+        "අනුකූලතාව සහ ගුණාත්මකභාවය පවත්වා ගැනීම",
+        "මිනුම් ඉවත් කිරීම",
+        "පිරිවැය සෑමවිටම ශූන්‍ය කිරීම"
+      ],
+      "answer": 1,
+      "explanation": "ප්‍රමිතීන් නිෂ්පාදන සහ ක්‍රියාවලි අතර සමාන අවශ්‍යතා පවත්වා ගැනීමට උපකාරී වේ.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 14,
+      "grade": "13",
+      "unit": "02",
+      "question": "ජල විදුලි බලාගාරයක ටර්බයිනය කරකවන්නේ කුමක්ද?",
+      "options": [
+        "ජලයේ ශක්තිය",
+        "ඉන්ධන ඉසින යන්ත්‍රය",
+        "බැටරිය පමණක්",
+        "කොම්ප්‍රෙසරය"
+      ],
+      "answer": 0,
+      "explanation": "උසකින් ගලා එන හෝ පීඩනය ඇති ජලය ටර්බයිනයට යාන්ත්‍රික ශක්තිය ලබා දෙයි.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 15,
+      "grade": "13",
+      "unit": "02",
+      "question": "විදුලි ජනකයක (Generator) මූලික ක්‍රියාකාරී මූලධර්මය කුමක්ද?",
+      "options": [
+        "විද්‍යුත් චුම්බක ප්‍රේරණය",
+        "ඝර්ෂණය පමණක්",
+        "රසායනික දහනය පමණක්",
+        "තාප සන්නයනය"
+      ],
+      "answer": 0,
+      "explanation": "චුම්බක ප්‍රවාහ සම්බන්ධතාව වෙනස් වීමෙන් විද්‍යුත් චාලක බලයක් ප්‍රේරණය වේ.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 16,
+      "grade": "13",
+      "unit": "03",
+      "question": "ඩයෝඩයක සාමාන්‍ය කාර්යය කුමක්ද?",
+      "options": [
+        "ධාරාව දෙදිශාවට සමානව ගලාදීම",
+        "ධාරාව එක් දිශාවකට ගලායාමට ඉඩදීම",
+        "විදුලි ශක්තිය ගබඩා කිරීම",
+        "යාන්ත්‍රික බලය වැඩි කිරීම"
+      ],
+      "answer": 1,
+      "explanation": "PN junction diode එක forward bias හි ධාරාවට ඉඩ දෙන අතර reverse bias හි එය අවහිර කරයි.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 17,
+      "grade": "13",
+      "unit": "03",
+      "question": "Bridge rectifier එකක කාර්යය කුමක්ද?",
+      "options": [
+        "DC සිට AC නිපදවීම",
+        "AC සිට pulsating DC ලබාගැනීම",
+        "වෝල්ටීයතාව මැනීම",
+        "ධාරාව ගබඩා කිරීම"
+      ],
+      "answer": 1,
+      "explanation": "Bridge rectifier එක ඩයෝඩ හතරක් භාවිතයෙන් AC දෙඅර්ධ චක්‍රම එකම දිශාවට ලබා දෙයි.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 18,
+      "grade": "13",
+      "unit": "04",
+      "question": "කේන්ද්‍රාපසාරී පොම්පයක ප්‍රධාන භ්‍රමණ කොටස කුමක්ද?",
+      "options": [
+        "Impeller",
+        "Piston ring",
+        "Fuse",
+        "Thermostat"
+      ],
+      "answer": 0,
+      "explanation": "Impeller එක තරලයට වේග ශක්තිය ලබා දෙයි.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 19,
+      "grade": "13",
+      "unit": "05",
+      "question": "Leveling හි BS යන්නෙන් අදහස් කරන්නේ කුමක්ද?",
+      "options": [
+        "Back Sight",
+        "Bottom Scale",
+        "Bearing System",
+        "Basic Survey"
+      ],
+      "answer": 0,
+      "explanation": "Back Sight කියවීමෙන් දන්නා Reduced Level එකක් භාවිතයෙන් Height of Instrument ගණනය කරයි.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 20,
+      "grade": "13",
+      "unit": "05",
+      "question": "HI = RL + BS නම් RL = 100.000 m සහ BS = 1.250 m වූ විට HI කීයද?",
+      "options": [
+        "98.750 m",
+        "100.125 m",
+        "101.250 m",
+        "102.500 m"
+      ],
+      "answer": 2,
+      "explanation": "HI = 100.000 + 1.250 = 101.250 m.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 21,
+      "grade": "13",
+      "unit": "06",
+      "question": "ගෘහස්ථ ජල සැපයුම් පද්ධතියක Backflow වැළැක්වීමේ අරමුණ කුමක්ද?",
+      "options": [
+        "ජලය ආපසු ගලා දූෂණය වීම වැළැක්වීම",
+        "ජලය රත් කිරීම",
+        "පීඩනය ශූන්‍ය කිරීම",
+        "නළයේ දිග වැඩි කිරීම"
+      ],
+      "answer": 0,
+      "explanation": "Backflow prevention මගින් දූෂිත ජලය පානීය සැපයුමට ආපසු ඇතුළුවීම වැළැක්වේ.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 22,
+      "grade": "13",
+      "unit": "07",
+      "question": "BOQ හි සාමාන්‍යයෙන් අඩංගු නොවන තොරතුර කුමක්ද?",
+      "options": [
+        "වැඩ අයිතම විස්තරය",
+        "ප්‍රමාණය",
+        "ඒකක මිල",
+        "කම්කරුවාගේ ප්‍රියතම වර්ණය"
+      ],
+      "answer": 3,
+      "explanation": "BOQ එක වැඩ අයිතම, ඒකක, ප්‍රමාණ, මිල සහ මුදල් එකතුව වැනි වියදම් තොරතුරු දක්වයි.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 23,
+      "grade": "13",
+      "unit": "07",
+      "question": "ප්‍රමාණය 8 m² සහ ඒකක මිල රු. 1,500 නම් මුළු මුදල කීයද?",
+      "options": [
+        "රු. 9,500",
+        "රු. 10,000",
+        "රු. 12,000",
+        "රු. 15,000"
+      ],
+      "answer": 2,
+      "explanation": "Amount = Quantity × Rate = 8 × 1,500 = රු. 12,000.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 24,
+      "grade": "13",
+      "unit": "08",
+      "question": "ව්‍යවසායකත්වයේ (Entrepreneurship) මූලික අංගයක් කුමක්ද?",
+      "options": [
+        "වෙළඳපොළ අවශ්‍යතාව හඳුනාගැනීම",
+        "අවදානම් නොසලකා හැරීම",
+        "ගිණුම් තබා නොගැනීම",
+        "පාරිභෝගිකයා නොසලකා හැරීම"
+      ],
+      "answer": 0,
+      "explanation": "ව්‍යාපාර අවස්ථාවක් හඳුනාගැනීමට පාරිභෝගික අවශ්‍යතා සහ වෙළඳපොළ විමර්ශනය වැදගත්ය.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    },
+    {
+      "id": 25,
+      "grade": "13",
+      "unit": "04",
+      "question": "Hydraulic system එකක බලය සම්ප්‍රේෂණය කරන්නේ කුමක් මගින්ද?",
+      "options": [
+        "සම්පීඩනය කළ හැකි වායුව පමණක්",
+        "පීඩනය යටතේ ඇති ද්‍රවය",
+        "ආලෝකය",
+        "ශබ්ද තරංග"
+      ],
+      "answer": 1,
+      "explanation": "Hydraulic පද්ධති සාමාන්‍යයෙන් අඩු සම්පීඩ්‍යතාවක් ඇති ද්‍රවය භාවිතයෙන් බලය සම්ප්‍රේෂණය කරයි.",
+      "kind": "Original practice question",
+      "source": "Original supplementary practice item; not an official past-paper question."
+    }
+  ],
+  "metadata": {
+    "syllabusBasis": "NIE A/L Engineering Technology syllabus implemented from 2017; check NIE for later revisions.",
+    "lessonCount": 18,
+    "practiceQuestionCount": 25,
+    "contentNotice": "Lessons and practice questions are supplementary original study material; not an official NIE textbook or official past-paper archive."
+  }
+}
